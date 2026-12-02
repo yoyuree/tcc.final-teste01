@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0a111b">
+    <meta name="robots" content="noindex">
+    <title>Site | MRT Designs e Ambientais</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@500;600;700&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js" defer></script>
+    <link rel="icon" type="image/png" href="practice.png">
+</head>
+<body>
+    <a class="pular-conteudo" href="#conteudo">Pular para o conteúdo</a>
+    <details class="acessibilidade">
+        <summary>Acessibilidade</summary>
+        <div class="acessibilidade-painel">
+            <p>Personalize a visualização</p>
+            <button type="button" data-acessibilidade="texto-menor">A− Diminuir texto</button>
+            <button type="button" data-acessibilidade="texto-maior">A+ Aumentar texto</button>
+            <button type="button" data-acessibilidade="contraste" aria-pressed="false">Ativar alto contraste</button>
+            <button type="button" data-acessibilidade="restaurar">Restaurar visual</button>
+            <span class="sr-only" data-acessibilidade-status role="status" aria-live="polite"></span>
+        </div>
+    </details>
+    <header class="cabecalho">
+        <a class="logo" href="index.html#inicio" aria-label="MRT Designs e Ambientais — início"><span>MRT</span><small>MARCENARIA SOB MEDIDA</small></a>
+        <button class="menu-botao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu-principal"><span></span><span></span><span></span></button>
+        <nav class="menu" id="menu-principal" aria-label="Navegação principal">
+            <a href="index.html#sobre">Sobre</a><a href="servicos.html">Serviços</a><a href="projetos.html">Projetos</a><a class="botao botao-menu" href="contato.html#formulario">Vamos conversar <span>↗</span></a>
+        </nav>
+    </header>
+    <main class="erro-pagina" id="conteudo">
+        <p class="etiqueta">ERRO 404</p>
+        <h1>Este caminho<br>não está por aqui.</h1>
+        <p>O endereço pode ter mudado ou não existir. Volte ao início e continue explorando.</p>
+        <a class="botao" href="index.html">Voltar ao início <span>↗</span></a>
+    </main>
+    <footer class="rodape"><div class="rodape-base"><span>© <span id="ano"></span> MRT Designs e Ambientais. Todos os direitos reservados.</span><a class="link-seta" href="contato.html#formulario">Fale sobre seu projeto <span>↗</span></a></div><div class="rodape-canais" aria-label="Canais de contato e redes sociais"></div></footer>
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+</body>
+</html>
